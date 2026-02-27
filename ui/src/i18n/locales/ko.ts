@@ -120,12 +120,6 @@ export const ko: TranslationMap = {
     zhCN: "简体中文 (중국어 간체)",
     zhTW: "繁體中文 (중국어 번체)",
     ptBR: "Português (브라질 포르투갈어)",
-    nl: "Nederlands (네덜란드어)",
-    fr: "Français (프랑스어)",
-    de: "Deutsch (독일어)",
-    it: "Italiano (이탈리아어)",
-    es: "Español (스페인어)",
-    ja: "日本語 (일본어)",
     ko: "한국어",
   },
 };
