@@ -729,8 +729,8 @@ Default slash command settings:
 
   </Accordion>
 
-  <Accordion title="Gateway proxy">
-    Route Discord gateway WebSocket traffic and startup REST lookups (application ID + allowlist resolution) through an HTTP(S) proxy with `channels.discord.proxy`.
+  <Accordion title="Proxy support">
+    Route all Discord traffic (gateway WebSocket, REST API calls, and startup lookups) through an HTTP(S) proxy with `channels.discord.proxy`.
 
 ```json5
 {
