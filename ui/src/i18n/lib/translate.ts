@@ -8,7 +8,6 @@ export const SUPPORTED_LOCALES: ReadonlyArray<Locale> = [
   "zh-CN",
   "zh-TW",
   "pt-BR",
-  "nl",
   "fr",
 ];
 
@@ -37,8 +36,6 @@ class I18nManager {
     if (navLang.startsWith("pt")) {
       return "pt-BR";
     }
-    if (navLang.startsWith("nl")) {
-      return "nl";
     }
     if (navLang.startsWith("fr")) {
       return "fr";
@@ -77,8 +74,6 @@ class I18nManager {
           module = await import("../locales/zh-TW.ts");
         } else if (locale === "pt-BR") {
           module = await import("../locales/pt-BR.ts");
-        } else if (locale === "nl") {
-          module = await import("../locales/nl.ts");
         } else if (locale === "fr") {
           module = await import("../locales/fr.ts");
         } else {
