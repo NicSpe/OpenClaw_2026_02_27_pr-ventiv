@@ -121,7 +121,6 @@ export const nl: TranslationMap = {
     zhCN: "简体中文 (Vereenvoudigd Chinees)",
     zhTW: "繁體中文 (Traditioneel Chinees)",
     ptBR: "Português (Braziliaans Portugees)",
-    nl: "Nederlands",
     fr: "Français (Frans)",
   },
 };
